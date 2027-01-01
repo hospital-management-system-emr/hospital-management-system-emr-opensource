@@ -223,8 +223,8 @@
                 <div style="padding-top: 15px;">
                   <p>BP&nbsp;{{vitals.BPSystolic}}/{{vitals.BPDiastolic}}</p>
                   <p>Pulse&nbsp;{{vitals.Pulse}}</p>
-                  <p>Ht...........{{vitals.Height}} cm</p>
-                  <p>Wt........... {{vitals.Weight}}kg</p>
+                  <p>Ht...........{{vitals.Height}} {{vitals.HeightUnit == 'inch' ? '' : (vitals.HeightUnit || 'cm')}}</p>
+                  <p>Wt........... {{vitals.Weight}} {{vitals.WeightUnit || 'kg'}}</p>
                   <p>Temp&nbsp;{{vitals.Temperature}}</p>
                   <p>R/R&nbsp;{{vitals.RespiratoryRatePerMin}}</p>
                   <p>SPO<sub>2</sub>&nbsp;{{vitals.SpO2}}</p>
@@ -309,10 +309,10 @@
                     <span>Sex.......</span>{{patientService.globalPatient.Gender}}
                   </div>
                   <div style="width: 11%; float: left;">
-                    <span>Ht.......</span>{{vitals.Height}}cm
+                    <span>Ht.......</span>{{vitals.Height}} {{vitals.HeightUnit == 'inch' ? '' : (vitals.HeightUnit || 'cm')}}
                   </div>
                   <div style="width: 11%; float: left;">
-                    <span>Wt.....</span>{{vitals.Weight}}kg
+                    <span>Wt.....</span>{{vitals.Weight}} {{vitals.WeightUnit || 'kg'}}
                   </div>
                 </div>
 
