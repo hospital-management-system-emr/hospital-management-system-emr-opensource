@@ -489,7 +489,7 @@ export class PatientOverviewComponent {
         this.weightPound.push(data[i].Weight * 2.205);
         this.weightkg.push(data[i].Weight);
       }
-      if (data[i].WeightUnit == "lbs") {
+      if (data[i].WeightUnit == "pound") {
         this.weightkg.push(data[i].Weight / 2.205);
         this.weightPound.push(data[i].Weight);
       }
